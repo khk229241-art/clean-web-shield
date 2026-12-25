@@ -106,6 +106,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
   font-variant-numeric: tabular-nums;
 }
 .break { overflow-wrap: anywhere; word-break: break-all; }
+.nw { white-space: nowrap; }
 
 code {
   font-family: var(--font-mono);
@@ -351,7 +352,7 @@ code {
 .toggle-all { flex: none; font-size: 13.5px; }
 
 /* 접이식 카드 */
-.guide-list { display: grid; gap: 14px; }
+.guide-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 
 .card {
   min-width: 0;
@@ -485,6 +486,7 @@ code {
 }
 .steps li {
   position: relative;
+  min-width: 0;
   padding-left: 40px;
   font-size: 14.5px;
   line-height: 1.75;
@@ -526,8 +528,9 @@ code {
   background: transparent;
   color: inherit;
   font-size: inherit;
-  white-space: pre;
-  overflow-wrap: normal;
+  /* 긴 URL·명령어도 좁은 화면에서 잘리지 않고 줄바꿈 */
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
   word-break: normal;
 }
 
@@ -546,11 +549,13 @@ code {
 
 .bullet-list {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   margin-top: 14px;
 }
 .bullet-list li {
   position: relative;
+  min-width: 0;
   padding-left: 18px;
   color: var(--ink-2);
   font-size: 14.5px;
@@ -612,7 +617,7 @@ code {
   border-radius: 12px;
 }
 
-.kv { display: grid; gap: 8px; }
+.kv { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
 .kv > div {
   display: flex;
   gap: 12px;
@@ -637,7 +642,7 @@ code {
   line-height: 1.7;
 }
 
-.link-list { display: grid; gap: 8px; margin-top: 14px; }
+.link-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 14px; }
 .link-row {
   display: flex;
   align-items: center;
@@ -674,7 +679,7 @@ code {
 .seg-korean { background: #0369a1; }
 .seg-popup { background: #b45309; }
 
-.rule-list { display: grid; gap: 10px; }
+.rule-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .rule-row {
   display: grid;
   grid-template-columns: 100px minmax(0, 1fr) auto 40px;
@@ -957,7 +962,7 @@ code {
   color: var(--ink);
   line-height: 1.4;
 }
-.breakdown { display: grid; }
+.breakdown { display: grid; grid-template-columns: minmax(0, 1fr); }
 .breakdown li {
   display: flex;
   align-items: baseline;
@@ -1167,6 +1172,10 @@ code {
   .dl-main { font-size: 20px; }
   .dl-sub { font-size: 12px; }
   .summary-strip li { padding: 4px 2px; }
+  .code-block { padding: 10px 12px; font-size: 12px; }
+  .sample-preview { gap: 6px; padding: 0 8px; }
+  .hash-box { padding: 12px 10px; gap: 8px; }
+  .hash-box .copy-btn { min-width: 64px; padding: 0 12px; }
 }
 
 /* ── backdrop-filter 미지원 폴백 ─────────────────────────────────────────── */

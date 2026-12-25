@@ -87,7 +87,7 @@
             <div class="collapse-inner">
               <div class="guide-body">
                 <ol class="steps">
-                  <li><strong>압축을 풀어요.</strong> 위에서 받은 <span class="mono">clean-web-shield.zip</span>을 폴더에 풀면 돼요. 폴더 안에 <span class="mono">manifest.json</span>이 바로 보여야 해요.</li>
+                  <li><strong>압축을 풀어요.</strong> 위에서 받은 <span class="mono nw">clean-web-shield.zip</span>을 폴더에 풀면 돼요. 폴더 안에 <span class="mono nw">manifest.json</span>이 바로 보여야 해요.</li>
                   <li><strong>확장 프로그램 화면을 열어요.</strong> 주소창에 아래 주소를 입력해요.
                     <pre class="code-block"><code>크롬      chrome://extensions
 엣지      edge://extensions
@@ -120,10 +120,10 @@
               <div class="guide-body">
                 <p class="callout callout-warn"><strong>먼저 알려 드려요.</strong> 일반 Android 크롬과 엣지에서는 이 확장을 설치할 수 없어요. 휴대폰에서는 아래 <strong>AdGuard DNS</strong>만 켜도 광고가 많이 줄어요.</p>
                 <ul class="bullet-list">
-                  <li><strong>Kiwi 브라우저</strong> — 메뉴 → Extensions(<span class="mono">kiwi://extensions</span>) → Developer mode → <span class="mono">+</span> → <span class="mono">clean-web-shield.zip</span> 선택. 단, 2025년 1월부터 업데이트가 멈춘 브라우저라 최신 사이트는 안 맞을 수 있어요.</li>
-                  <li><strong>Firefox Nightly</strong> — 설정에서 로고 5번 탭 → <span class="mono">about:config</span>에서 <span class="mono">xpinstall.signatures.required=false</span> → ZIP 이름을 <span class="mono">.xpi</span>로 바꿔서 "파일에서 확장 설치".</li>
+                  <li><strong>Kiwi 브라우저</strong> — 메뉴 → Extensions(<span class="mono nw">kiwi://extensions</span>) → Developer mode → <span class="mono">+</span> → <span class="mono nw">clean-web-shield.zip</span> 선택. 단, 2025년 1월부터 업데이트가 멈춘 브라우저라 최신 사이트는 안 맞을 수 있어요.</li>
+                  <li><strong>Firefox Nightly</strong> — 설정에서 로고 5번 탭 → <span class="mono nw">about:config</span>에서 <span class="mono">xpinstall.<wbr>signatures.<wbr>required=false</span> → ZIP 이름을 <span class="mono nw">.xpi</span>로 바꿔서 "파일에서 확장 설치".</li>
                   <li><strong>PC에서 임시로 넣기 (모든 Firefox Android)</strong> — 휴대폰의 USB 원격 디버깅을 켜고 PC에서 실행해요.
-                    <pre class="code-block"><code>npx web-ext run --target=firefox-android --android-device=&lt;기기ID&gt;</code></pre>
+                    <pre class="code-block"><code>npx web-ext run <span class="nw">--target=firefox-android</span> <span class="nw">--android-device=&lt;기기ID&gt;</span></code></pre>
                     브라우저를 닫으면 사라질 수 있는 테스트용이에요.</li>
                   <li><strong>정식으로 남겨 두기 (AMO 서명)</strong> — addons.mozilla.org에 비공개로 올려서 서명받은 XPI를 설치하면 정식 Firefox에서도 유지돼요.</li>
                 </ul>
@@ -157,7 +157,7 @@
                 </div>
                 <ul class="bullet-list">
                   <li><strong>Android</strong> — 설정 → 네트워크(인터넷) → 개인 DNS → 호스트 이름에 붙여넣기.</li>
-                  <li><strong>Windows 11</strong> — 설정 → 네트워크 및 인터넷 → DNS 서버 할당 → 수동 → DoH 칸에 <code>https://dns.adguard-dns.com/dns-query</code> 넣기.</li>
+                  <li><strong>Windows 11</strong> — 설정 → 네트워크 및 인터넷 → DNS 서버 할당 → 수동 → DoH 칸에 <code>https://<wbr>dns.adguard-dns.com/<wbr>dns-query</code> 넣기.</li>
                 </ul>
               </div>
             </div>
@@ -311,12 +311,12 @@
                 <ul class="bullet-list">
                   <li><strong>원래 방식 (기본)</strong> — 0~100점으로 재서 65점 이상이면 숨겨요. 인터넷으로 아무것도 보내지 않아요.</li>
                   <li><strong>내 컴퓨터의 AI (Ollama · LM Studio)</strong> — 내 PC 안에서만 돌아가요.
-                    <pre class="code-block"><code>Ollama     http://localhost:11434/v1/chat/completions   (예: ollama pull llama3.2 → ollama serve)
-LM Studio  http://localhost:1234/v1/chat/completions</code></pre>
+                    <pre class="code-block"><code>Ollama     http://<wbr>localhost:11434/<wbr>v1/<wbr>chat/<wbr>completions   (예: ollama pull llama3.2 → ollama serve)
+LM Studio  http://<wbr>localhost:1234/<wbr>v1/<wbr>chat/<wbr>completions</code></pre>
                   </li>
-                  <li><strong>OpenAI 호환 AI (내 키)</strong> — 내가 넣은 주소로만 보내요. 예: <span class="mono">https://api.openai.com/v1/chat/completions</span>, 모델 <span class="mono">gpt-4o-mini</span>.</li>
+                  <li><strong>OpenAI 호환 AI (내 키)</strong> — 내가 넣은 주소로만 보내요. 예: <span class="mono">https://<wbr>api.openai.com/<wbr>v1/<wbr>chat/<wbr>completions</span>, 모델 <span class="mono nw">gpt-4o-mini</span>.</li>
                   <li><strong>보내는 정보</strong> — 태그 이름 · 클래스 이름 · 크기 · 위치 · 링크 주소뿐이에요. <strong>글 내용 · 쿠키 · 입력한 값 · 주소 경로는 보내지 않아요.</strong></li>
-                  <li><strong>키 보관</strong> — API 키는 내 브라우저 저장소(<span class="mono">chrome.storage.local</span>)에만 있어요. 한 번에 최대 3개만, 이미 본 모양은 기억해 다시 묻지 않아요(최대 300개).</li>
+                  <li><strong>키 보관</strong> — API 키는 내 브라우저 저장소(<span class="mono nw">chrome.storage.local</span>)에만 있어요. 한 번에 최대 3개만, 이미 본 모양은 기억해 다시 묻지 않아요(최대 300개).</li>
                 </ul>
               </div>
             </div>
@@ -338,7 +338,7 @@ LM Studio  http://localhost:1234/v1/chat/completions</code></pre>
           <div class="collapse" id="card-panel-demo" data-guide-panel="demo" aria-hidden="true" inert>
             <div class="collapse-inner">
               <div class="guide-body">
-                <p class="body-line">예시를 누르면 확장에 들어 있는 실제 점수 계산기(<span class="mono">ai_classifier.js</span>)가 바로 점수를 매겨요.</p>
+                <p class="body-line">예시를 누르면 확장에 들어 있는 실제 점수 계산기(<span class="mono nw">ai_classifier.js</span>)가 바로 점수를 매겨요.</p>
                 <div class="demo-grid">
                   <div class="demo-samples" role="group" aria-label="검사할 예시 고르기">
                     <button type="button" class="sample-btn" data-sample="ad" aria-pressed="true">
@@ -404,7 +404,7 @@ LM Studio  http://localhost:1234/v1/chat/completions</code></pre>
                     <p class="demo-privacy"><span aria-hidden="true">🔒</span> 모두 이 브라우저 안에서만 계산해요. 밖으로 보내는 것 없음.</p>
                   </div>
                 </div>
-                <p class="demo-footnote">점수는 확장에 들어 있는 <span class="mono">ai_classifier.js</span>가 계산한 실제 값이에요. AI 판별은 기본으로 꺼져 있어요.</p>
+                <p class="demo-footnote">점수는 확장에 들어 있는 <span class="mono nw">ai_classifier.js</span>가 계산한 실제 값이에요. AI 판별은 기본으로 꺼져 있어요.</p>
               </div>
             </div>
           </div>
@@ -455,7 +455,7 @@ LM Studio  http://localhost:1234/v1/chat/completions</code></pre>
                   <li>멀쩡한 부분이 숨겨지면 팝업에서 <strong>이 사이트 보호 OFF</strong>를 누르거나 <strong>초기화</strong>한 뒤 새로고침하세요.</li>
                   <li>아주 큰 광고 목록(EasyList 전체)을 대신하지는 못해요. 그래서 uBlock Origin이나 AdGuard DNS와 같이 쓰는 걸 추천해요.</li>
                   <li>설치하거나 업데이트하기 전에 열려 있던 페이지는 새로고침(F5)을 해야 적용돼요.</li>
-                  <li>브라우저 설정 화면(<span class="mono">chrome://</span>), 확장 스토어, PDF 화면에서는 동작하지 않아요.</li>
+                  <li>브라우저 설정 화면(<span class="mono nw">chrome://</span>), 확장 스토어, PDF 화면에서는 동작하지 않아요.</li>
                   <li>일반 Android 크롬에서는 확장 프로그램을 설치할 수 없어요. 휴대폰에서는 Firefox 계열이나 AdGuard DNS를 써 주세요.</li>
                   <li>실제 브라우저와 실제 사이트에서의 동작은 쓰는 환경에서 확인이 필요해요. (제작 환경에서는 Node 모의 테스트까지 마쳤어요)</li>
                 </ul>
