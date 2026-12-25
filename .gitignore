@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node / build / test temp
+node_modules/
+npm-debug.log*
+*.log
+.cws-tests/
+.cache/
+dist/
+*.xpi
+*.crx
+*.pem
+
+# Release zips are attached to GitHub Releases, not committed
+clean-web-shield.zip

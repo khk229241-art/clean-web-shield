@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CleanWeb Shield</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main class="popup" id="app">
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="" width="30" height="30">
+      <div class="brand-text">
+        <h1>CleanWeb Shield</h1>
+        <span class="ver">v2.0.0</span>
+      </div>
+    </div>
+    <span class="badge" id="siteStatus">확인 중…</span>
+  </header>
+
+  <section class="card site-card" aria-label="현재 사이트">
+    <div class="site-line">
+      <span class="label">현재 사이트</span>
+      <strong id="siteHost" class="host">—</strong>
+    </div>
+    <label class="row toggle-row" for="siteToggle">
+      <span class="row-text">
+        <b>이 사이트에서 보호</b>
+        <small>끄면 이 사이트에서는 아무것도 숨기지 않아요</small>
+      </span>
+      <input type="checkbox" id="siteToggle" class="switch" checked>
+      <span class="switch-ui" aria-hidden="true"></span>
+    </label>
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-num" id="statTotal">0</span>
+        <span class="stat-label">오늘 숨김</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="statSite">0</span>
+        <span class="stat-label">이 사이트</span>
+      </div>
+    </div>
+    <p class="hint" id="siteHint"></p>
+  </section>
+
+  <section class="actions" aria-label="빠른 동작">
+    <button id="pickerBtn" class="btn btn-primary" type="button">👆 안 막힌 배너 직접 숨기기</button>
+    <button id="resetBtn" class="btn btn-secondary" type="button">↩ 이 사이트 숨김 규칙 초기화</button>
+  </section>
+
+  <section class="card" aria-label="필터 팩">
+    <div class="section-head">
+      <h2>필터 팩</h2>
+      <span class="mini" id="rulesetNote">3종 내장</span>
+    </div>
+    <label class="row pack-row" for="rulesetGeneral">
+      <span class="row-text">
+        <b>일반 광고·트래커 (EasyList 계열)</b>
+        <small>범용 광고·트래커 네트워크</small>
+      </span>
+      <input type="checkbox" id="rulesetGeneral" class="switch" checked>
+      <span class="switch-ui" aria-hidden="true"></span>
+    </label>
+    <label class="row pack-row" for="rulesetKorean">
+      <span class="row-text">
+        <b>한국어 광고·배너</b>
+        <small>국내 광고 네트워크·배너 경로</small>
+      </span>
+      <input type="checkbox" id="rulesetKorean" class="switch" checked>
+      <span class="switch-ui" aria-hidden="true"></span>
+    </label>
+    <label class="row pack-row" for="rulesetPopup">
+      <span class="row-text">
+        <b>팝업·팝언더·리다이렉트</b>
+        <small>강제 새 창·팝언더 네트워크</small>
+      </span>
+      <input type="checkbox" id="rulesetPopup" class="switch" checked>
+      <span class="switch-ui" aria-hidden="true"></span>
+    </label>
+    <p class="hint" id="rulesetNote2">끄면 해당 필터 팩의 네트워크 차단만 멈춰요. 페이지 요소 정리는 계속 동작합니다.</p>
+  </section>
+
+  <details class="card details" id="aiSection">
+    <summary>
+      <span>🤖 AI 스마트 판별 설정</span>
+      <span class="mini" id="aiModeBadge">내장 점수제</span>
+    </summary>
+    <div class="details-body">
+      <label class="field">
+        <span>모드</span>
+        <select id="aiMode">
+          <option value="builtin">내장 점수제 엔진 (AI 없음, 기본)</option>
+          <option value="ollama">로컬 AI (Ollama · LM Studio)</option>
+          <option value="openai">OpenAI 호환 API (본인 키)</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>엔드포인트 URL</span>
+        <input type="url" id="aiEndpoint" placeholder="http://localhost:11434/v1/chat/completions" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="field">
+        <span>모델명</span>
+        <input type="text" id="aiModel" placeholder="llama3.2" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="field">
+        <span>API 키 (로컬 AI는 비워두세요)</span>
+        <input type="password" id="aiKey" placeholder="sk-..." autocomplete="off" spellcheck="false">
+      </label>
+      <p class="privacy" id="aiPrivacyNote">🔒 본문·쿠키·입력값은 보내지 않아요. 태그·class/id 토큰·크기·position/z-index·링크 도메인만 전송합니다. 키는 이 브라우저에만 저장됩니다.</p>
+      <button id="aiRunBtn" class="btn btn-ai" type="button">🤖 AI 판별 실행</button>
+      <p class="hint" id="aiStatus">기본은 내장 점수제(임계값 65)로 동작합니다. AI는 이 버튼을 누를 때만 호출돼요.</p>
+    </div>
+  </details>
+
+  <details class="card details" id="dnsSection">
+    <summary>
+      <span>🛡️ AdGuard DNS / uBlock Origin 병행</span>
+      <span class="mini">가장 강력</span>
+    </summary>
+    <div class="details-body">
+      <p class="privacy">기기 전체 광고를 DNS 단계에서 차단하려면 Android <b>설정 → 네트워크 → 개인 DNS</b>에 아래 호스트명을 넣으세요. PC·Firefox에선 <b>uBlock Origin</b>을 함께 쓰면 가장 강력합니다.</p>
+      <div class="copy-row">
+        <code id="dnsValue">dns.adguard-dns.com</code>
+        <button id="dnsCopyBtn" class="btn btn-small" type="button">📋 복사</button>
+      </div>
+      <p class="hint" id="dnsCopyStatus"></p>
+    </div>
+  </details>
+
+  <p class="footer-note" id="footerNote">모바일은 Firefox Android / Kiwi 브라우저에서 지원됩니다.</p>
+  <p class="hint status-line" id="statusMsg" role="status" aria-live="polite"></p>
+</main>
+<script src="ai_classifier.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

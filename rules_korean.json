@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ad.daum.net^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||cafe-ads-api.daum.net^",
+      "resourceTypes": ["script", "xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||t1.daumcdn.net/adfit/",
+      "resourceTypes": ["script", "sub_frame"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adcr.naver.com^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adpopcorn.com^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adpnut.com^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ad.about.co.kr^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ad.adinc.kr^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adinc.co.kr^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adv.imadrep.co.kr^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ad.reople.co.kr^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ads.mncmedia.co.kr^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ad.smartmediarep.com^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||widerplanet.com^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 15,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||realclick.co.kr^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 16,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||mobon.net^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 17,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adplex.co.kr^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 18,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||exelbid.com^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 19,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||dable.io^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 20,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||tnkad.net^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 21,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||admanmedia.com^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 22,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||hancomad.com^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 23,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||innity.net^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  },
+  {
+    "id": 24,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||interworksmedia.co.kr^",
+      "resourceTypes": ["script", "sub_frame", "image", "xmlhttprequest", "ping", "other"]
+    }
+  }
+]

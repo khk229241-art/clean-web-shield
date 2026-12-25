@@ -1,0 +1,68 @@
+{
+  "manifest_version": 3,
+  "name": "CleanWeb Shield",
+  "version": "2.0.0",
+  "description": "범용 광고·팝업·팝언더·투명 클릭 하이재킹 덮개를 정리하는 PC·모바일 겸용 확장 프로그램 (오픈소스 필터 패턴 내장 + 선택형 AI 판별)",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "CleanWeb Shield",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": [
+    "declarativeNetRequest",
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "cws_general",
+        "enabled": true,
+        "path": "rules_general.json"
+      },
+      {
+        "id": "cws_korean",
+        "enabled": true,
+        "path": "rules_korean.json"
+      },
+      {
+        "id": "cws_popup",
+        "enabled": true,
+        "path": "rules_popup.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["inject_main.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["ai_classifier.js", "cleaner.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cleanweb-shield@local.extension",
+      "strict_min_version": "128.0"
+    }
+  }
+}
