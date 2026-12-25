@@ -159,15 +159,15 @@
         protectedContext: false
       },
       breakdown: [
-        ['+32', 'class에 광고 강한 토큰 "ad" (24 + 8×1)', 'pos'],
-        ['+17', 'class에 광고 중간 토큰 "banner" (12 + 5×1)', 'pos'],
-        ['+18', 'position: fixed', 'pos'],
-        ['+18', 'z-index 9999 (≥ 999)', 'pos'],
-        ['+6', '화면 면적 12% (0 < 비율 ≤ 50%)', 'pos'],
-        ['+6', '화면 아래쪽 가장자리 (stickyEdge: bottom)', 'pos'],
-        ['+10', '내부에 iframe/ins 포함', 'pos'],
-        ['+8', '외부 도메인 링크 포함', 'pos'],
-        ['+4', '링크 호스트명 1개 (promo.example)', 'pos']
+        ['+32', '이름에 "ad"(광고)가 들어 있어요', 'pos'],
+        ['+17', '이름에 "banner"(배너)가 들어 있어요', 'pos'],
+        ['+18', '화면에 고정돼 있어요 (fixed)', 'pos'],
+        ['+18', '다른 것보다 맨 위에 떠 있어요 (z-index 9999)', 'pos'],
+        ['+6', '화면의 12%를 차지해요', 'pos'],
+        ['+6', '화면 아래쪽 끝에 붙어 있어요', 'pos'],
+        ['+10', '안에 다른 화면(iframe)이 들어 있어요', 'pos'],
+        ['+8', '바깥 사이트로 가는 링크가 있어요', 'pos'],
+        ['+4', '링크 주소가 1개 적혀 있어요 (promo.example)', 'pos']
       ]
     },
     overlay: {
@@ -180,12 +180,12 @@
         protectedContext: false
       },
       breakdown: [
-        ['+18', 'z-index 9999 (≥ 999)', 'pos'],
-        ['+8', '화면 면적 100% (≥ 60%)', 'pos'],
-        ['+25', '투명 배경 + position: absolute + 면적 60% 이상', 'pos'],
-        ['+20', 'opacity 0.02 (≤ 0.08 — 거의 안 보이는 레이어)', 'pos'],
-        ['+8', '외부 도메인 링크 포함', 'pos'],
-        ['+4', '링크 호스트명 1개 (track.example)', 'pos']
+        ['+18', '다른 것보다 맨 위에 떠 있어요 (z-index 9999)', 'pos'],
+        ['+8', '화면 전체(100%)를 덮어요', 'pos'],
+        ['+25', '배경이 투명한데 화면을 덮고 있어요', 'pos'],
+        ['+20', '거의 안 보여요 (opacity 0.02)', 'pos'],
+        ['+8', '바깥 사이트로 가는 링크가 있어요', 'pos'],
+        ['+4', '링크 주소가 1개 적혀 있어요 (track.example)', 'pos']
       ]
     },
     menu: {
@@ -199,7 +199,7 @@
       },
       protected: true,
       breakdown: [
-        ['=5', '보호 영역(<nav> 안) — protectedContext: true → 5점 고정', 'keep']
+        ['=5', '안전한 영역(<nav> 메뉴 안)이라 5점으로 고정돼요', 'keep']
       ]
     }
   };
@@ -251,17 +251,17 @@
     if (scoreEl) scoreEl.textContent = String(score);
 
     if (verdictEl) {
-      verdictEl.textContent = hide ? '숨김 대상' : '유지';
+      verdictEl.textContent = hide ? '숨겨요' : '그대로 둬요';
       verdictEl.classList.toggle('is-hide', hide);
       verdictEl.classList.toggle('is-keep', !hide);
     }
     if (verdictNoteEl) {
       if (sample.protected) {
-        verdictNoteEl.textContent = '보호 영역(<nav> 안) → 점수와 관계없이 유지';
+        verdictNoteEl.textContent = '안전한 영역(<nav> 안)이라 건드리지 않아요';
       } else if (hide) {
-        verdictNoteEl.textContent = '임계값 65 이상 → 숨김 후보 (display: none)';
+        verdictNoteEl.textContent = '65점 이상이라 숨겨요';
       } else {
-        verdictNoteEl.textContent = '임계값 65 미만 → 그대로 유지';
+        verdictNoteEl.textContent = '65점보다 낮아서 그대로 둬요';
       }
     }
 
@@ -293,7 +293,7 @@
         var totalTxt = doc.createElement('span');
         totalTxt.className = 'b-text';
         totalTxt.textContent = raw !== score
-          ? '합계 ' + raw + '점 → 100점 상한 적용 = ' + score + '점'
+          ? '합계 ' + raw + '점 → 100점이 가장 높아서 ' + score + '점'
           : '합계 = ' + score + '점';
         var totalPts = doc.createElement('span');
         totalPts.className = 'pts';

@@ -3,405 +3,498 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>CleanWeb Shield v2.0.0 — 광고·팝업·투명 덮개 정리 확장 프로그램</title>
-  <meta name="description" content="CleanWeb Shield v2.0.0: 투명 클릭 하이재킹 덮개, 고정 광고 배너, 강제 팝업·팝언더를 정리하는 PC·모바일 겸용 MV3 확장 프로그램. 필터 62규칙 내장, 선택형 AI 판별, 무료 MIT.">
+  <title>CleanWeb Shield v2.0.0 — 광고와 팝업, 알아서 정리해 줘요</title>
+  <meta name="description" content="브라우저에 설치하면 시끄러운 광고·팝업·투명 덮개를 알아서 정리해 주는 무료 확장 프로그램 CleanWeb Shield v2.0.0. 다운로드와 쉬운 설치 안내.">
   <meta name="theme-color" content="#f4f7f9">
   <link rel="icon" type="image/png" href="icons/icon48.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <a class="skip-link" href="#cards">바로 내용 보기</a>
   <div class="bg-decor" aria-hidden="true"></div>
 
-  <header class="site-header lg-glass">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="CleanWeb Shield — 맨 위로">
-        <img src="icons/icon48.png" alt="" width="32" height="32">
-        <span class="brand-name">CleanWeb Shield</span>
-        <span class="brand-ver">v2.0.0</span>
-      </a>
-      <nav class="header-nav" aria-label="바로가기">
-        <a class="header-link header-guide lg-btn lg-btn-light" href="#guide">설치 가이드</a>
-        <a class="header-link lg-btn lg-btn-light" href="https://github.com/khk229241-art/clean-web-shield" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
-
   <main id="main">
-    <!-- ── Hero ─────────────────────────────────────────────── -->
+    <!-- ── 첫 화면: 제목 + 쉬운 설명 한 줄 + 큰 다운로드 버튼 하나 ── -->
     <section class="hero" id="top" aria-labelledby="heroTitle">
       <div class="wrap hero-inner">
-        <p class="eyebrow"><span aria-hidden="true">🛡️</span> v2.0.0 · 오픈소스 MIT · AI 판별 기본 OFF</p>
-        <h1 id="heroTitle">광고·팝업·투명 덮개를<br>브라우저에서 한 번에 정리</h1>
-        <p class="lede">CleanWeb Shield는 어떤 웹사이트에서든 <strong>투명 클릭 하이재킹 덮개</strong>, <strong>고정·플로팅 광고 배너</strong>, <strong>강제 팝업·팝언더</strong>, <strong>전체 화면 외부 iframe 덮개</strong>를 정리하는 PC·모바일 겸용 MV3 확장 프로그램입니다. 특정 사이트 전용 코드는 넣지 않았고, 몰래 데이터를 보내지 않습니다.</p>
-
-        <div class="hero-actions">
-          <a class="cta lg-btn lg-btn-primary" id="downloadBtn" data-testid="download-cta" href="https://github.com/khk229241-art/clean-web-shield/releases/download/v2.0.0/clean-web-shield.zip" download="clean-web-shield.zip">
-            <span aria-hidden="true">⬇</span> clean-web-shield.zip 다운로드 (v2.0.0)
-          </a>
-          <div class="hero-secondary">
-            <a class="sec-btn lg-btn lg-btn-light" id="heroGuideLink" href="#guide">설치 가이드 보기</a>
-            <a class="sec-btn lg-btn lg-btn-light" href="https://github.com/khk229241-art/clean-web-shield/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release 노트 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <p class="cta-meta">v2.0.0 · 55,541 bytes (54.2 KB) · <span class="mono">clean-web-shield.zip</span> · SHA-256은 아래 카드에서 한 번에 복사</p>
-
-        <ul class="summary-strip lg-glass" id="summaryStrip" aria-label="한눈에 요약">
-          <li><strong>v2.0.0</strong><span>버전</span></li>
-          <li><strong>62규칙</strong><span>필터 3팩</span></li>
-          <li><strong>46ms</strong><span>500노드 정리*</span></li>
-          <li><strong>MIT</strong><span>무료 오픈소스</span></li>
-          <li><strong>PC·모바일</strong><span>MV3 확장</span></li>
-        </ul>
-        <p class="strip-note">* Node.js 모의 DOM 테스트 기준: 정상 450 + 광고 50 = 500노드에서 50개를 약 46ms에 정리했어요. 실제 브라우저·사이트 환경에 따라 달라질 수 있습니다.</p>
+        <p class="hero-brand">
+          <img src="icons/icon48.png" alt="" width="40" height="40">
+          <span>CleanWeb Shield</span>
+        </p>
+        <h1 id="heroTitle">광고와 팝업,<br>알아서 정리해 줘요</h1>
+        <p class="hero-line">브라우저에 설치하면 시끄러운 광고·팝업·투명 덮개를 알아서 치워 주는 무료 확장 프로그램이에요.</p>
+        <a class="hero-download lg-btn lg-btn-primary" id="downloadBtn" data-testid="download-cta" href="https://github.com/khk229241-art/clean-web-shield/releases/download/v2.0.0/clean-web-shield.zip" download="clean-web-shield.zip" aria-label="clean-web-shield.zip 다운로드 (v2.0.0)">
+          <span class="dl-main"><span aria-hidden="true">⬇</span> 다운로드</span>
+          <span class="dl-sub">clean-web-shield.zip · v2.0.0 · 54 KB</span>
+        </a>
       </div>
     </section>
 
-    <!-- ── Overview cards ──────────────────────────────────── -->
-    <section class="section wrap" id="overview" aria-labelledby="overviewTitle">
-      <div class="section-head">
-        <h2 id="overviewTitle">한눈에 보기</h2>
-        <p>받을 파일, 복사해 둘 주소, 내장된 필터를 먼저 확인하세요.</p>
-      </div>
-
-      <div class="card-grid">
-        <article class="card file-card" aria-labelledby="fileTitle">
-          <h3 id="fileTitle" class="card-title"><span aria-hidden="true">📦</span> 다운로드 파일</h3>
-          <dl class="kv">
-            <div><dt>파일</dt><dd class="mono break">clean-web-shield.zip</dd></div>
-            <div><dt>버전</dt><dd>v2.0.0 <span class="dot">·</span> 55,541 bytes (54.2 KB)</dd></div>
-            <div><dt>게시</dt><dd>2026-12-26 07:09 (KST)</dd></div>
-            <div><dt>라이선스</dt><dd>MIT License</dd></div>
-          </dl>
-          <div class="hash-box">
-            <span class="field-label" id="shaLabel">SHA-256</span>
-            <code id="shaValue" class="mono break">093c5cef999b89ceada3bc756ae49a61db88c28fb8eba38d158b17409454760f</code>
-            <button type="button" class="copy-btn lg-btn lg-btn-light" id="shaCopyBtn" data-copy="sha" data-copy-value="093c5cef999b89ceada3bc756ae49a61db88c28fb8eba38d158b17409454760f" aria-label="SHA-256 값 복사">
-              <span class="copy-label">복사</span>
-            </button>
-          </div>
-          <p class="hint">받은 파일이 같은지 확인하려면 <code>certutil -hashfile clean-web-shield.zip SHA256</code>(Windows) 또는 <code>sha256sum clean-web-shield.zip</code>(macOS·Linux)을 실행해 보세요.</p>
-          <a class="link-row" id="releaseLink" href="https://github.com/khk229241-art/clean-web-shield/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release 페이지 열기 <span aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="card dns-card" aria-labelledby="dnsTitle">
-          <h3 id="dnsTitle" class="card-title"><span aria-hidden="true">🛡️</span> AdGuard DNS 원클릭 복사</h3>
-          <p class="card-desc">기기 전체 광고를 DNS 단계에서 먼저 거릅니다. CleanWeb Shield와 함께 쓰면 빈틈이 줄어요.</p>
-          <div class="hash-box">
-            <span class="field-label">개인 DNS 호스트명</span>
-            <code id="dnsValue" class="mono break">dns.adguard-dns.com</code>
-            <button type="button" class="copy-btn lg-btn lg-btn-light" id="dnsCopyBtn" data-copy="dns" data-copy-value="dns.adguard-dns.com" aria-label="AdGuard DNS 호스트명 복사">
-              <span class="copy-label">복사</span>
-            </button>
-          </div>
-          <ul class="mini-steps">
-            <li><strong>Android</strong> 설정 → 네트워크(인터넷) → 개인 DNS → 호스트 이름에 붙여넣기</li>
-            <li><strong>Windows 11</strong> 설정 → 네트워크 및 인터넷 → DNS 서버 할당 → 수동 → DoH 템플릿에 <code>https://dns.adguard-dns.com/dns-query</code></li>
-          </ul>
-        </article>
-
-        <article class="card rules-card" aria-labelledby="rulesTitle" data-testid="rules-card">
-          <div class="card-head-row">
-            <h3 id="rulesTitle" class="card-title"><span aria-hidden="true">🧱</span> 필터 3팩 · 총 <span id="rulesTotal">62</span>규칙</h3>
-            <span class="pill pill-count">62규칙</span>
-          </div>
-          <div class="rule-bar" aria-hidden="true">
-            <span class="seg seg-general" style="width:32.26%"></span>
-            <span class="seg seg-korean" style="width:38.71%"></span>
-            <span class="seg seg-popup" style="width:29.03%"></span>
-          </div>
-          <ul class="rule-list">
-            <li class="rule-row" data-rule="general">
-              <span class="rule-name">일반·트래커</span>
-              <span class="rule-desc">일반 광고·트래커 네트워크</span>
-              <code class="rule-file mono">rules_general.json</code>
-              <span class="rule-count" data-count="20">20</span>
-            </li>
-            <li class="rule-row" data-rule="korean">
-              <span class="rule-name">한국어 광고</span>
-              <span class="rule-desc">국내 광고·배너 네트워크</span>
-              <code class="rule-file mono">rules_korean.json</code>
-              <span class="rule-count" data-count="24">24</span>
-            </li>
-            <li class="rule-row" data-rule="popup">
-              <span class="rule-name">팝업·팝언더</span>
-              <span class="rule-desc">팝업·리다이렉트 네트워크</span>
-              <code class="rule-file mono">rules_popup.json</code>
-              <span class="rule-count" data-count="18">18</span>
-            </li>
-          </ul>
-          <p class="hint">세 팩 모두 팝업에서 개별 ON/OFF 할 수 있어요. 불법·특정 사이트 도메인 하드코딩 0건, <span class="mono">main_frame</span> 차단 0건.</p>
-        </article>
-
-        <article class="card features-card" aria-labelledby="featuresTitle">
-          <h3 id="featuresTitle" class="card-title"><span aria-hidden="true">✨</span> 무엇을 정리하나요</h3>
-          <ul class="feature-grid">
-            <li>
-              <span class="f-ico" aria-hidden="true">🧹</span>
-              <div><strong>투명 클릭 하이재킹 덮개</strong><p>화면 60% 이상을 덮고 <span class="mono">opacity ≤ 0.08</span>이거나 투명한 빈 레이어를 자동 제거</p></div>
-            </li>
-            <li>
-              <span class="f-ico" aria-hidden="true">📌</span>
-              <div><strong>고정·플로팅 광고 배너</strong><p><span class="mono">fixed/sticky</span> + 가장자리 + 광고 키워드·외부 링크·iframe 조합을 점수로 판단 → <span class="mono">display: none !important</span></p></div>
-            </li>
-            <li>
-              <span class="f-ico" aria-hidden="true">🪟</span>
-              <div><strong>강제 팝업·팝언더 차단</strong><p>다른 도메인으로 여는 <span class="mono">window.open</span> 차단. 같은 도메인·직접 누른 <span class="mono">&lt;a target="_blank"&gt;</span>는 허용</p></div>
-            </li>
-            <li>
-              <span class="f-ico" aria-hidden="true">🖼️</span>
-              <div><strong>전체 화면 외부 iframe 덮개</strong><p><span class="mono">z-index ≥ 999</span>로 화면을 덮는 외부 출처 iframe 제거</p></div>
-            </li>
-            <li>
-              <span class="f-ico" aria-hidden="true">👆</span>
-              <div><strong>직접 찍어서 숨기기 (Picker)</strong><p>안 막힌 배너를 탭/클릭해 사이트별 규칙으로 영구 저장. 취소는 <span class="mono">ESC</span></p></div>
-            </li>
-            <li>
-              <span class="f-ico" aria-hidden="true">🚫</span>
-              <div><strong>오탐 방지</strong><p><span class="mono">&lt;header&gt;·&lt;nav&gt;·&lt;main&gt;·&lt;footer&gt;</span>, <span class="mono">role="dialog"</span>, <span class="mono">aria-modal="true"</span>와 그 내부는 건드리지 않아요</p></div>
-            </li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <!-- ── Interactive demo ────────────────────────────────── -->
-    <section class="section wrap" id="demo" aria-labelledby="demoTitle">
-      <div class="section-head">
-        <h2 id="demoTitle">🎮 내장 점수제 엔진 체험</h2>
-        <p>요소를 눌러 보세요. 확장에 실제로 들어 있는 <span class="mono">ai_classifier.js</span>가 이 페이지에서 바로 점수를 계산합니다.</p>
-      </div>
-
-      <div class="card demo-card">
-        <div class="demo-samples" role="group" aria-label="검사할 예시 요소 선택">
-          <button type="button" class="sample-btn" data-sample="ad" aria-pressed="true">
-            <span class="sample-preview preview-ad" aria-hidden="true">
-              <span class="fake-ad-tag">AD</span>
-              <span class="fake-ad-text">지금 확인하세요!</span>
-              <span class="fake-ad-host">promo.example</span>
-            </span>
-            <span class="sample-meta">
-              <span class="sample-name">가짜 광고 배너</span>
-              <span class="sample-hint">fixed · z-index 9999 · iframe 포함</span>
-            </span>
-          </button>
-
-          <button type="button" class="sample-btn" data-sample="overlay" aria-pressed="false">
-            <span class="sample-preview preview-overlay" aria-hidden="true">
-              <span class="fake-overlay-box">투명 클릭 덮개</span>
-            </span>
-            <span class="sample-meta">
-              <span class="sample-name">투명 클릭 덮개</span>
-              <span class="sample-hint">opacity 0.02 · 전체 화면 · 외부 링크</span>
-            </span>
-          </button>
-
-          <button type="button" class="sample-btn" data-sample="menu" aria-pressed="false">
-            <span class="sample-preview preview-menu" aria-hidden="true">
-              <span class="fake-nav"><span>홈</span><span>메뉴</span><span>로그인</span></span>
-            </span>
-            <span class="sample-meta">
-              <span class="sample-name">정상 메뉴 버튼</span>
-              <span class="sample-hint">&lt;nav&gt; 안 · protectedContext</span>
-            </span>
-          </button>
-        </div>
-
-        <div class="demo-result" id="demoResult" role="region" aria-label="점수 결과">
-          <div class="result-top">
-            <div class="result-title">
-              <p class="result-kicker">선택한 요소</p>
-              <h3 id="demoName">가짜 광고 배너</h3>
-            </div>
-            <div class="score-wrap">
-              <span class="score" id="demoScore">100</span><span class="score-max">/ 100</span>
-            </div>
-          </div>
-
-          <div class="verdict-row">
-            <span class="verdict is-hide" id="demoVerdict">숨김 대상</span>
-            <span class="verdict-note" id="demoVerdictNote">임계값 65 이상 → 숨김 후보</span>
-          </div>
-
-          <div class="meter-wrap">
-            <div class="meter" id="demoMeter" role="meter" aria-label="내장 점수제 점수" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
-              <div class="meter-fill is-hide" id="demoMeterFill"></div>
-            </div>
-            <div class="meter-threshold" aria-hidden="true"><span>65</span></div>
-          </div>
-          <div class="meter-caption" aria-hidden="true"><span>0 · 안전</span><span>65 · 숨김 기준</span><span>100</span></div>
-
-          <h4 class="breakdown-title">점수 계산 내역</h4>
-          <ul class="breakdown" id="demoBreakdown"></ul>
-          <p class="demo-engine" id="demoEngine"></p>
-          <p class="demo-privacy"><span aria-hidden="true">🔒</span> 모든 계산은 이 브라우저 안에서만 실행돼요. 외부 전송 0건.</p>
-        </div>
-      </div>
-      <p class="demo-footnote">점수는 <span class="mono">CWSClassifier.scoreElement()</span>의 실제 출력값이고, 화면의 내역은 같은 가중치를 풀어 쓴 것입니다. AI 판별은 기본 OFF이며, 내장 점수제는 외부로 아무것도 보내지 않습니다.</p>
-    </section>
-
-    <!-- ── Install guide (collapsible) ─────────────────────── -->
-    <section class="section wrap" id="guide" aria-labelledby="guideTitle">
+    <!-- ── 접이식 카드: 필요한 것만 펼쳐 보기 ── -->
+    <section class="section wrap" id="cards" aria-labelledby="cardsTitle">
       <div class="section-head section-head-row">
         <div>
-          <h2 id="guideTitle">🛠️ 설치 가이드</h2>
-          <p>항목을 눌러 필요한 단계만 펼쳐 보세요. 처음에는 모두 접혀 있어요.</p>
+          <h2 id="cardsTitle">필요한 것만 펼쳐 보세요</h2>
+          <p>카드를 누르면 자세한 내용이 열려요. 처음에는 모두 닫혀 있어요.</p>
         </div>
-        <button type="button" class="toggle-all lg-btn lg-btn-light" id="toggleAllGuides" aria-label="설치 가이드 모두 펼치기" aria-expanded="false">모두 펼치기</button>
+        <button type="button" class="toggle-all lg-btn lg-btn-light" id="toggleAllGuides" aria-label="모든 카드 펼치기" aria-expanded="false">모두 펼치기</button>
       </div>
 
       <div class="guide-list">
+
+        <!-- 1. 한눈에 보기 -->
         <article class="card guide-item">
           <h3 class="guide-h">
-            <button type="button" class="guide-trigger" id="guide-trigger-pc" data-guide-trigger="pc" aria-expanded="false" aria-controls="guide-panel-pc">
-              <span class="guide-icon" aria-hidden="true">💻</span>
+            <button type="button" class="guide-trigger" id="card-trigger-summary" data-guide-trigger="summary" aria-expanded="false" aria-controls="card-panel-summary">
+              <span class="guide-icon" aria-hidden="true">✨</span>
               <span class="guide-titles">
-                <span class="guide-title">PC (Chrome · Edge · Whale · Brave)</span>
-                <span class="guide-sub">압축 해제 후 개발자 모드로 로드 · 1→4단계</span>
+                <span class="guide-title">한눈에 보기</span>
+                <span class="guide-sub">버전 · 규칙 수 · 속도 · 라이선스</span>
               </span>
               <span class="chev" aria-hidden="true">⌄</span>
             </button>
           </h3>
-          <div class="collapse" id="guide-panel-pc" data-guide-panel="pc" aria-hidden="true" inert>
+          <div class="collapse" id="card-panel-summary" data-guide-panel="summary" aria-hidden="true" inert>
+            <div class="collapse-inner">
+              <div class="guide-body">
+                <ul class="summary-strip lg-glass" id="summaryStrip" aria-label="한눈에 요약">
+                  <li><strong>v2.0.0</strong><span>버전</span></li>
+                  <li><strong>62규칙</strong><span>필터 3팩</span></li>
+                  <li><strong>46ms</strong><span>500노드 정리*</span></li>
+                  <li><strong>MIT</strong><span>무료 오픈소스</span></li>
+                  <li><strong>PC·모바일</strong><span>MV3 확장</span></li>
+                </ul>
+                <p class="strip-note">* Node.js 모의 테스트 기준: 정상 450개 + 광고 50개 = 500개 요소에서 50개를 약 46ms에 정리했어요. 실제 브라우저와 사이트에 따라 달라질 수 있어요.</p>
+                <p class="body-line">무료(MIT 라이선스)이고, PC와 일부 모바일 브라우저에서 쓸 수 있어요. 허락 없이 내 정보를 밖으로 보내지 않아요.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. PC 설치 -->
+        <article class="card guide-item">
+          <h3 class="guide-h">
+            <button type="button" class="guide-trigger" id="card-trigger-pc" data-guide-trigger="pc" aria-expanded="false" aria-controls="card-panel-pc">
+              <span class="guide-icon" aria-hidden="true">💻</span>
+              <span class="guide-titles">
+                <span class="guide-title">PC에 설치하기</span>
+                <span class="guide-sub">크롬 · 엣지 · 웨일 · 브레이브 — 4단계면 끝나요</span>
+              </span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </button>
+          </h3>
+          <div class="collapse" id="card-panel-pc" data-guide-panel="pc" aria-hidden="true" inert>
             <div class="collapse-inner">
               <div class="guide-body">
                 <ol class="steps">
-                  <li><strong>압축 풀기</strong> — <span class="mono">clean-web-shield.zip</span>을 폴더에 풉니다. 폴더 안에 <span class="mono">manifest.json</span>이 바로 보여야 해요(한 겹 더 들어가면 안 됨).</li>
-                  <li><strong>확장 프로그램 페이지 열기</strong> — 주소창에 아래 중 하나를 입력합니다.
-                    <pre class="code-block"><code>Chrome  chrome://extensions
-Edge    edge://extensions
-Whale   whale://extensions
-Brave   brave://extensions</code></pre>
+                  <li><strong>압축을 풀어요.</strong> 위에서 받은 <span class="mono">clean-web-shield.zip</span>을 폴더에 풀면 돼요. 폴더 안에 <span class="mono">manifest.json</span>이 바로 보여야 해요.</li>
+                  <li><strong>확장 프로그램 화면을 열어요.</strong> 주소창에 아래 주소를 입력해요.
+                    <pre class="code-block"><code>크롬      chrome://extensions
+엣지      edge://extensions
+웨일      whale://extensions
+브레이브  brave://extensions</code></pre>
                   </li>
-                  <li><strong>개발자 모드 켜기</strong> — 페이지 오른쪽 위 <span class="mono">개발자 모드</span> 스위치를 켭니다.</li>
-                  <li><strong>압축해제된 확장 프로그램 로드</strong> — 버튼을 누르고 1번에서 푼 폴더를 선택한 뒤, 툴바의 🛡️ 아이콘(고정을 추천)을 눌러 팝업을 엽니다.</li>
+                  <li><strong>개발자 모드를 켜요.</strong> 오른쪽 위에 있는 <span class="mono">개발자 모드</span> 스위치를 켜면 돼요.</li>
+                  <li><strong>폴더를 골라서 불러와요.</strong> <span class="mono">압축해제된 확장 프로그램을 로드</span>를 누르고 1번에서 푼 폴더를 선택해요. 끝! 툴바의 🛡️ 아이콘을 누르면 설정 창이 열려요.</li>
                 </ol>
-                <p class="callout">설치·업데이트 전에 이미 열려 있던 페이지는 <strong>F5 새로고침</strong> 후 적용돼요. Chrome·Edge 일부 버전은 ZIP을 직접 고르지 못하므로 반드시 폴더로 풀어서 로드하세요.</p>
+                <p class="callout">이미 열려 있던 페이지는 <strong>새로고침(F5)</strong>을 해야 적용돼요. 크롬·엣지 일부 버전은 ZIP 파일을 바로 못 고르니 꼭 폴더로 풀어서 불러와 주세요.</p>
               </div>
             </div>
           </div>
         </article>
 
+        <!-- 3. 모바일 설치 -->
         <article class="card guide-item">
           <h3 class="guide-h">
-            <button type="button" class="guide-trigger" id="guide-trigger-mobile" data-guide-trigger="mobile" aria-expanded="false" aria-controls="guide-panel-mobile">
+            <button type="button" class="guide-trigger" id="card-trigger-mobile" data-guide-trigger="mobile" aria-expanded="false" aria-controls="card-panel-mobile">
               <span class="guide-icon" aria-hidden="true">📱</span>
               <span class="guide-titles">
-                <span class="guide-title">모바일 (Firefox Nightly · web-ext · AMO)</span>
-                <span class="guide-sub">현실 안내 — 일반 Chrome 불가 · Kiwi 아카이브 · Firefox 3가지 경로</span>
+                <span class="guide-title">휴대폰에 설치하기</span>
+                <span class="guide-sub">일반 크롬에서는 안 돼요 — 되는 방법만 골라 적었어요</span>
               </span>
               <span class="chev" aria-hidden="true">⌄</span>
             </button>
           </h3>
-          <div class="collapse" id="guide-panel-mobile" data-guide-panel="mobile" aria-hidden="true" inert>
+          <div class="collapse" id="card-panel-mobile" data-guide-panel="mobile" aria-hidden="true" inert>
             <div class="collapse-inner">
               <div class="guide-body">
-                <p class="callout callout-warn"><strong>현실 안내</strong> — 일반 Android Chrome과 Edge Android에서는 이 확장을 직접 설치할 수 없어요(Chrome은 확장 자체가 불가, Edge는 스토어 허용 목록만 가능).</p>
+                <p class="callout callout-warn"><strong>먼저 알려 드려요.</strong> 일반 Android 크롬과 엣지에서는 이 확장을 설치할 수 없어요. 휴대폰에서는 아래 <strong>AdGuard DNS</strong>만 켜도 광고가 많이 줄어요.</p>
                 <ul class="bullet-list">
-                  <li><strong>Kiwi Browser (Android)</strong> — 메뉴 → Extensions (<span class="mono">kiwi://extensions</span>) → Developer mode → <span class="mono">+</span> → <span class="mono">clean-web-shield.zip</span> 선택. 단, Kiwi는 2025년 1월 이후 아카이브되어 최신 사이트 호환성은 보장되지 않아요.</li>
-                  <li><strong>Firefox Nightly (v128+)</strong> — 설정 → About Firefox 로고 5회 탭 → <span class="mono">about:config</span>에서 <span class="mono">xpinstall.signatures.required=false</span> → ZIP을 <span class="mono">.xpi</span>로 이름만 바꿔 "파일에서 확장 설치"로 선택.</li>
-                  <li><strong>PC에서 임시 설치 (모든 Firefox Android)</strong> — 기기의 USB 원격 디버깅을 켜고 PC에서 실행합니다.
+                  <li><strong>Kiwi 브라우저</strong> — 메뉴 → Extensions(<span class="mono">kiwi://extensions</span>) → Developer mode → <span class="mono">+</span> → <span class="mono">clean-web-shield.zip</span> 선택. 단, 2025년 1월부터 업데이트가 멈춘 브라우저라 최신 사이트는 안 맞을 수 있어요.</li>
+                  <li><strong>Firefox Nightly</strong> — 설정에서 로고 5번 탭 → <span class="mono">about:config</span>에서 <span class="mono">xpinstall.signatures.required=false</span> → ZIP 이름을 <span class="mono">.xpi</span>로 바꿔서 "파일에서 확장 설치".</li>
+                  <li><strong>PC에서 임시로 넣기 (모든 Firefox Android)</strong> — 휴대폰의 USB 원격 디버깅을 켜고 PC에서 실행해요.
                     <pre class="code-block"><code>npx web-ext run --target=firefox-android --android-device=&lt;기기ID&gt;</code></pre>
-                    브라우저를 닫으면 사라질 수 있는 개발·테스트용 설치예요.</li>
-                  <li><strong>AMO(unlisted) 서명</strong> — addons.mozilla.org 개발자 계정에 비공개로 올려 서명된 XPI를 받아 설치하면 정식 버전에서도 유지됩니다.</li>
-                  <li><strong>가장 쉬운 모바일 대안</strong> — 위의 <strong>AdGuard DNS</strong>만 설정해도 기기 전체 광고를 상당 부분 걸러요.</li>
+                    브라우저를 닫으면 사라질 수 있는 테스트용이에요.</li>
+                  <li><strong>정식으로 남겨 두기 (AMO 서명)</strong> — addons.mozilla.org에 비공개로 올려서 서명받은 XPI를 설치하면 정식 Firefox에서도 유지돼요.</li>
                 </ul>
               </div>
             </div>
           </div>
         </article>
 
+        <!-- 4. AdGuard DNS -->
         <article class="card guide-item">
           <h3 class="guide-h">
-            <button type="button" class="guide-trigger" id="guide-trigger-ai" data-guide-trigger="ai" aria-expanded="false" aria-controls="guide-panel-ai">
-              <span class="guide-icon" aria-hidden="true">🤖</span>
+            <button type="button" class="guide-trigger" id="card-trigger-dns" data-guide-trigger="dns" aria-expanded="false" aria-controls="card-panel-dns">
+              <span class="guide-icon" aria-hidden="true">🛡️</span>
               <span class="guide-titles">
-                <span class="guide-title">선택형 AI 스마트 판별</span>
-                <span class="guide-sub">기본 OFF · 로컬 Ollama / 본인 API 키 · 메타데이터만 최소 전송</span>
+                <span class="guide-title">AdGuard DNS 설정하기</span>
+                <span class="guide-sub">기기 전체 광고를 한 번에 줄여요 — 주소 복사 한 번이면 돼요</span>
               </span>
               <span class="chev" aria-hidden="true">⌄</span>
             </button>
           </h3>
-          <div class="collapse" id="guide-panel-ai" data-guide-panel="ai" aria-hidden="true" inert>
+          <div class="collapse" id="card-panel-dns" data-guide-panel="dns" aria-hidden="true" inert>
             <div class="collapse-inner">
               <div class="guide-body">
-                <p class="callout">AI 스마트 판별은 <strong>기본 OFF</strong>이고, 팝업에서 <strong>"🤖 AI 판별 실행" 버튼을 누를 때만</strong> 호출돼요. 미연결·타임아웃(20초)·오류 시에는 내장 점수제로 즉시 폴백합니다.</p>
+                <p class="body-line">AdGuard DNS는 인터넷 주소를 찾는 첫 단계에서 광고를 걸러 줘요. CleanWeb Shield와 같이 쓰면 빈틈이 더 줄어요.</p>
+                <div class="hash-box">
+                  <span class="field-label">복사할 주소</span>
+                  <code id="dnsValue" class="mono break">dns.adguard-dns.com</code>
+                  <button type="button" class="copy-btn lg-btn lg-btn-light" id="dnsCopyBtn" data-copy="dns" data-copy-value="dns.adguard-dns.com" aria-label="AdGuard DNS 주소 복사">
+                    <span class="copy-label">복사</span>
+                  </button>
+                </div>
                 <ul class="bullet-list">
-                  <li><strong>내장 점수제 엔진 (기본)</strong> — 0~100점 가중치. 외부 전송 0건, 숨김 기준 65점(폴백 시 70점).</li>
-                  <li><strong>로컬 AI (Ollama · LM Studio)</strong> — 내 PC의 로컬 서버로만 요청합니다.
+                  <li><strong>Android</strong> — 설정 → 네트워크(인터넷) → 개인 DNS → 호스트 이름에 붙여넣기.</li>
+                  <li><strong>Windows 11</strong> — 설정 → 네트워크 및 인터넷 → DNS 서버 할당 → 수동 → DoH 칸에 <code>https://dns.adguard-dns.com/dns-query</code> 넣기.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. 무엇을 정리해 주나요 -->
+        <article class="card guide-item">
+          <h3 class="guide-h">
+            <button type="button" class="guide-trigger" id="card-trigger-features" data-guide-trigger="features" aria-expanded="false" aria-controls="card-panel-features">
+              <span class="guide-icon" aria-hidden="true">🧹</span>
+              <span class="guide-titles">
+                <span class="guide-title">무엇을 정리해 주나요</span>
+                <span class="guide-sub">광고 · 팝업 · 투명 덮개 · 직접 숨기기</span>
+              </span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </button>
+          </h3>
+          <div class="collapse" id="card-panel-features" data-guide-panel="features" aria-hidden="true" inert>
+            <div class="collapse-inner">
+              <div class="guide-body">
+                <ul class="feature-grid">
+                  <li>
+                    <span class="f-ico" aria-hidden="true">🧹</span>
+                    <div><strong>투명 덮개</strong><p>눈에는 안 보이는데 클릭을 가로채는 투명한 막을 치워요.</p></div>
+                  </li>
+                  <li>
+                    <span class="f-ico" aria-hidden="true">📌</span>
+                    <div><strong>떠다니는 광고</strong><p>화면 가장자리에 붙어 있는 광고 배너를 숨겨요.</p></div>
+                  </li>
+                  <li>
+                    <span class="f-ico" aria-hidden="true">🪟</span>
+                    <div><strong>튀어나오는 팝업</strong><p>누르지도 않았는데 뜨는 새 창과 새 탭을 막아요.</p></div>
+                  </li>
+                  <li>
+                    <span class="f-ico" aria-hidden="true">🖼️</span>
+                    <div><strong>화면을 덮는 광고</strong><p>화면 전체를 덮는 바깥 사이트 창을 치워요.</p></div>
+                  </li>
+                  <li>
+                    <span class="f-ico" aria-hidden="true">👆</span>
+                    <div><strong>직접 숨기기</strong><p>남은 광고는 직접 눌러서 숨길 수 있어요. 한 번 숨기면 기억해요. 취소는 ESC.</p></div>
+                  </li>
+                  <li>
+                    <span class="f-ico" aria-hidden="true">🚫</span>
+                    <div><strong>멀쩡한 곳은 그대로</strong><p>메뉴·머리글·본문처럼 꼭 필요한 곳은 건드리지 않아요.</p></div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. 다운로드 파일 확인 -->
+        <article class="card guide-item">
+          <h3 class="guide-h">
+            <button type="button" class="guide-trigger" id="card-trigger-file" data-guide-trigger="file" aria-expanded="false" aria-controls="card-panel-file">
+              <span class="guide-icon" aria-hidden="true">📦</span>
+              <span class="guide-titles">
+                <span class="guide-title">다운로드 파일 확인</span>
+                <span class="guide-sub">버전 · 크기 · SHA-256 복사</span>
+              </span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </button>
+          </h3>
+          <div class="collapse" id="card-panel-file" data-guide-panel="file" aria-hidden="true" inert>
+            <div class="collapse-inner">
+              <div class="guide-body">
+                <dl class="kv">
+                  <div><dt>파일</dt><dd class="mono break">clean-web-shield.zip</dd></div>
+                  <div><dt>버전</dt><dd>v2.0.0 <span class="dot">·</span> 55,541 bytes (54.2 KB)</dd></div>
+                  <div><dt>올린 날</dt><dd>2026-12-26 07:09 (KST)</dd></div>
+                  <div><dt>라이선스</dt><dd>MIT License</dd></div>
+                </dl>
+                <div class="hash-box">
+                  <span class="field-label" id="shaLabel">SHA-256 (파일 지문)</span>
+                  <code id="shaValue" class="mono break">093c5cef999b89ceada3bc756ae49a61db88c28fb8eba38d158b17409454760f</code>
+                  <button type="button" class="copy-btn lg-btn lg-btn-light" id="shaCopyBtn" data-copy="sha" data-copy-value="093c5cef999b89ceada3bc756ae49a61db88c28fb8eba38d158b17409454760f" aria-label="SHA-256 값 복사">
+                    <span class="copy-label">복사</span>
+                  </button>
+                </div>
+                <p class="hint">받은 파일이 맞는지 궁금하면 <code>certutil -hashfile clean-web-shield.zip SHA256</code>(Windows) 또는 <code>sha256sum clean-web-shield.zip</code>(맥·리눅스)을 실행해서 위 값과 같은지 봐요.</p>
+                <a class="link-row" id="releaseLink" href="https://github.com/khk229241-art/clean-web-shield/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release 페이지 열기 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. 필터 62규칙 -->
+        <article class="card guide-item">
+          <h3 class="guide-h">
+            <button type="button" class="guide-trigger" id="card-trigger-rules" data-guide-trigger="rules" aria-expanded="false" aria-controls="card-panel-rules">
+              <span class="guide-icon" aria-hidden="true">🧱</span>
+              <span class="guide-titles">
+                <span class="guide-title">필터 62규칙 보기</span>
+                <span class="guide-sub">광고 주소 62개를 미리 막아 둬요 — 팩별로 켜고 끌 수 있어요</span>
+              </span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </button>
+          </h3>
+          <div class="collapse" id="card-panel-rules" data-guide-panel="rules" aria-hidden="true" inert>
+            <div class="collapse-inner">
+              <div class="guide-body">
+                <p class="body-line">요약: 총 <strong><span id="rulesTotal">62</span>개</strong> 규칙이 들어 있어요.</p>
+                <div class="rule-bar" aria-hidden="true">
+                  <span class="seg seg-general" style="width:32.26%"></span>
+                  <span class="seg seg-korean" style="width:38.71%"></span>
+                  <span class="seg seg-popup" style="width:29.03%"></span>
+                </div>
+                <ul class="rule-list">
+                  <li class="rule-row" data-rule="general">
+                    <span class="rule-name">일반·트래커</span>
+                    <span class="rule-desc">일반 광고·트래커 주소</span>
+                    <code class="rule-file mono">rules_general.json</code>
+                    <span class="rule-count" data-count="20">20</span>
+                  </li>
+                  <li class="rule-row" data-rule="korean">
+                    <span class="rule-name">한국어 광고</span>
+                    <span class="rule-desc">국내 광고·배너 주소</span>
+                    <code class="rule-file mono">rules_korean.json</code>
+                    <span class="rule-count" data-count="24">24</span>
+                  </li>
+                  <li class="rule-row" data-rule="popup">
+                    <span class="rule-name">팝업·팝언더</span>
+                    <span class="rule-desc">팝업·강제 이동 주소</span>
+                    <code class="rule-file mono">rules_popup.json</code>
+                    <span class="rule-count" data-count="18">18</span>
+                  </li>
+                </ul>
+                <p class="hint">특정 사이트 주소를 하드코딩한 규칙은 0개예요. 팝업 설정에서 세 팩을 따로 켜고 끌 수 있어요.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. AI 판별 -->
+        <article class="card guide-item">
+          <h3 class="guide-h">
+            <button type="button" class="guide-trigger" id="card-trigger-ai" data-guide-trigger="ai" aria-expanded="false" aria-controls="card-panel-ai">
+              <span class="guide-icon" aria-hidden="true">🤖</span>
+              <span class="guide-titles">
+                <span class="guide-title">AI 판별 (선택)</span>
+                <span class="guide-sub">기본은 꺼져 있어요 — 켜도 필요한 정보만 보내요</span>
+              </span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </button>
+          </h3>
+          <div class="collapse" id="card-panel-ai" data-guide-panel="ai" aria-hidden="true" inert>
+            <div class="collapse-inner">
+              <div class="guide-body">
+                <p class="callout"><strong>기본은 꺼져 있어요.</strong> 설정 창에서 <strong>"AI 판별 실행"</strong> 버튼을 누를 때만 써요. 연결이 안 되거나 20초 넘게 걸리면 원래 점수 방식으로 바로 돌아가요.</p>
+                <ul class="bullet-list">
+                  <li><strong>원래 방식 (기본)</strong> — 0~100점으로 재서 65점 이상이면 숨겨요. 인터넷으로 아무것도 보내지 않아요.</li>
+                  <li><strong>내 컴퓨터의 AI (Ollama · LM Studio)</strong> — 내 PC 안에서만 돌아가요.
                     <pre class="code-block"><code>Ollama     http://localhost:11434/v1/chat/completions   (예: ollama pull llama3.2 → ollama serve)
 LM Studio  http://localhost:1234/v1/chat/completions</code></pre>
                   </li>
-                  <li><strong>OpenAI 호환 API (본인 키)</strong> — 본인이 입력한 엔드포인트로만 요청합니다. 예: <span class="mono">https://api.openai.com/v1/chat/completions</span>, 모델 <span class="mono">gpt-4o-mini</span>.</li>
-                  <li><strong>보내는 것</strong> — 태그명 · class/id 토큰 · 크기/비율 · position/z-index · 링크 호스트명뿐. <strong>본문 텍스트 · 쿠키 · 폼 입력값 · URL 경로/쿼리스트링은 보내지 않아요.</strong></li>
-                  <li><strong>저장·부하</strong> — API 키는 <span class="mono">chrome.storage.local</span>에만 저장되고, 동시 최대 3개 워커 + 구조 해시 캐시(최대 300개)로 중복 호출을 줄입니다.</li>
+                  <li><strong>OpenAI 호환 AI (내 키)</strong> — 내가 넣은 주소로만 보내요. 예: <span class="mono">https://api.openai.com/v1/chat/completions</span>, 모델 <span class="mono">gpt-4o-mini</span>.</li>
+                  <li><strong>보내는 정보</strong> — 태그 이름 · 클래스 이름 · 크기 · 위치 · 링크 주소뿐이에요. <strong>글 내용 · 쿠키 · 입력한 값 · 주소 경로는 보내지 않아요.</strong></li>
+                  <li><strong>키 보관</strong> — API 키는 내 브라우저 저장소(<span class="mono">chrome.storage.local</span>)에만 있어요. 한 번에 최대 3개만, 이미 본 모양은 기억해 다시 묻지 않아요(최대 300개).</li>
                 </ul>
               </div>
             </div>
           </div>
         </article>
 
+        <!-- 9. 점수제 데모 -->
         <article class="card guide-item">
           <h3 class="guide-h">
-            <button type="button" class="guide-trigger" id="guide-trigger-combo" data-guide-trigger="combo" aria-expanded="false" aria-controls="guide-panel-combo">
-              <span class="guide-icon" aria-hidden="true">🛡️</span>
+            <button type="button" class="guide-trigger" id="card-trigger-demo" data-guide-trigger="demo" aria-expanded="false" aria-controls="card-panel-demo">
+              <span class="guide-icon" aria-hidden="true">🎮</span>
               <span class="guide-titles">
-                <span class="guide-title">더 강력한 병행 조합</span>
-                <span class="guide-sub">uBlock Origin + List-KR + AdGuard DNS</span>
+                <span class="guide-title">점수 매기는 방법 해 보기</span>
+                <span class="guide-sub">광고 같은 것과 평범한 버튼을 눌러 점수를 비교해 봐요</span>
               </span>
               <span class="chev" aria-hidden="true">⌄</span>
             </button>
           </h3>
-          <div class="collapse" id="guide-panel-combo" data-guide-panel="combo" aria-hidden="true" inert>
+          <div class="collapse" id="card-panel-demo" data-guide-panel="demo" aria-hidden="true" inert>
             <div class="collapse-inner">
               <div class="guide-body">
-                <ul class="bullet-list">
-                  <li><strong>uBlock Origin + List-KR (Firefox)</strong> — MV3 제한 없는 강력한 차단과 한국어 필터. Chrome·Edge에서는 uBlock Origin Lite 또는 AdGuard 확장을 함께 쓰세요.</li>
-                  <li><strong>AdGuard DNS</strong> — <span class="mono">dns.adguard-dns.com</span>을 기기 DNS로 설정하면 앱·브라우저 전체 광고를 먼저 걸러요(위 카드에서 원클릭 복사).</li>
-                  <li><strong>CleanWeb Shield</strong> — uBlock Origin이 놓치기 쉬운 투명 덮개 · 강제 팝업 · 직접 숨기기(Picker)를 보완합니다.</li>
-                </ul>
-                <p class="callout">일반 광고는 uBlock Origin·AdGuard DNS가, 투명 덮개와 강제 팝업은 CleanWeb Shield가 맡는 식으로 역할을 나눠 함께 쓸 수 있어요.</p>
+                <p class="body-line">예시를 누르면 확장에 들어 있는 실제 점수 계산기(<span class="mono">ai_classifier.js</span>)가 바로 점수를 매겨요.</p>
+                <div class="demo-grid">
+                  <div class="demo-samples" role="group" aria-label="검사할 예시 고르기">
+                    <button type="button" class="sample-btn" data-sample="ad" aria-pressed="true">
+                      <span class="sample-preview preview-ad" aria-hidden="true">
+                        <span class="fake-ad-tag">AD</span>
+                        <span class="fake-ad-text">지금 확인하세요!</span>
+                        <span class="fake-ad-host">promo.example</span>
+                      </span>
+                      <span class="sample-meta">
+                        <span class="sample-name">가짜 광고 배너</span>
+                        <span class="sample-hint">화면 아래에 붙은 배너 · 맨 위에 떠 있음</span>
+                      </span>
+                    </button>
+
+                    <button type="button" class="sample-btn" data-sample="overlay" aria-pressed="false">
+                      <span class="sample-preview preview-overlay" aria-hidden="true">
+                        <span class="fake-overlay-box">투명 클릭 덮개</span>
+                      </span>
+                      <span class="sample-meta">
+                        <span class="sample-name">투명 클릭 덮개</span>
+                        <span class="sample-hint">거의 안 보임 · 화면 전체 · 바깥 링크</span>
+                      </span>
+                    </button>
+
+                    <button type="button" class="sample-btn" data-sample="menu" aria-pressed="false">
+                      <span class="sample-preview preview-menu" aria-hidden="true">
+                        <span class="fake-nav"><span>홈</span><span>메뉴</span><span>로그인</span></span>
+                      </span>
+                      <span class="sample-meta">
+                        <span class="sample-name">정상 메뉴 버튼</span>
+                        <span class="sample-hint">메뉴(&lt;nav&gt;) 안의 평범한 버튼</span>
+                      </span>
+                    </button>
+                  </div>
+
+                  <div class="demo-result" id="demoResult" role="region" aria-label="점수 결과">
+                    <div class="result-top">
+                      <div class="result-title">
+                        <p class="result-kicker">고른 예시</p>
+                        <h4 id="demoName">가짜 광고 배너</h4>
+                      </div>
+                      <div class="score-wrap">
+                        <span class="score" id="demoScore">100</span><span class="score-max">/ 100</span>
+                      </div>
+                    </div>
+
+                    <div class="verdict-row">
+                      <span class="verdict is-hide" id="demoVerdict">숨겨요</span>
+                      <span class="verdict-note" id="demoVerdictNote">65점 이상이라 숨겨요</span>
+                    </div>
+
+                    <div class="meter-wrap">
+                      <div class="meter" id="demoMeter" role="meter" aria-label="점수" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
+                        <div class="meter-fill is-hide" id="demoMeterFill"></div>
+                      </div>
+                      <div class="meter-threshold" aria-hidden="true"><span>65</span></div>
+                    </div>
+                    <div class="meter-caption" aria-hidden="true"><span>0 · 그대로 둬요</span><span>65 · 숨김 기준</span><span>100</span></div>
+
+                    <h5 class="breakdown-title">왜 이 점수가 나왔나요</h5>
+                    <ul class="breakdown" id="demoBreakdown"></ul>
+                    <p class="demo-engine" id="demoEngine"></p>
+                    <p class="demo-privacy"><span aria-hidden="true">🔒</span> 모두 이 브라우저 안에서만 계산해요. 밖으로 보내는 것 없음.</p>
+                  </div>
+                </div>
+                <p class="demo-footnote">점수는 확장에 들어 있는 <span class="mono">ai_classifier.js</span>가 계산한 실제 값이에요. AI 판별은 기본으로 꺼져 있어요.</p>
               </div>
             </div>
           </div>
         </article>
-      </div>
-    </section>
 
-    <!-- ── Limits & license ────────────────────────────────── -->
-    <section class="section wrap" id="about" aria-labelledby="aboutTitle">
-      <div class="section-head">
-        <h2 id="aboutTitle">현실 한계 &amp; 라이선스</h2>
-        <p>과장 없이, 되는 것과 안 되는 것을 정리했어요.</p>
-      </div>
-
-      <div class="card-grid">
-        <article class="card" id="limits" aria-labelledby="limitsTitle">
-          <h3 class="card-title" id="limitsTitle"><span aria-hidden="true">⚠️</span> 현실 한계</h3>
-          <ul class="bullet-list">
-            <li>정상 사이트 요소가 숨겨지면 팝업에서 <strong>이 사이트 보호 OFF</strong> 또는 <strong>초기화</strong> 후 새로고침하세요.</li>
-            <li>MV3 <span class="mono">declarativeNetRequest</span> 정적 룰셋 한도가 있어 EasyList 전체를 대체하지 않아요.</li>
-            <li>설치·업데이트 전에 열려 있던 페이지는 새로고침(F5) 후 적용됩니다.</li>
-            <li><span class="mono">chrome://</span>, 확장 스토어, PDF 뷰어 같은 내부 페이지에서는 동작하지 않아요.</li>
-            <li>일반 Android Chrome은 확장 설치 자체가 불가능합니다. 모바일은 Firefox 계열 또는 AdGuard DNS를 쓰세요.</li>
-            <li>실제 브라우저 로드와 실사이트 동작은 사용 환경에서 확인이 필요합니다. (제작 환경에서는 Node 모의 DOM 검증까지 완료)</li>
-          </ul>
+        <!-- 10. 병행 조합 -->
+        <article class="card guide-item">
+          <h3 class="guide-h">
+            <button type="button" class="guide-trigger" id="card-trigger-combo" data-guide-trigger="combo" aria-expanded="false" aria-controls="card-panel-combo">
+              <span class="guide-icon" aria-hidden="true">🛡️</span>
+              <span class="guide-titles">
+                <span class="guide-title">더 강력하게 쓰려면</span>
+                <span class="guide-sub">다른 광고 차단기와 같이 쓰면 더 깔끔해요</span>
+              </span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </button>
+          </h3>
+          <div class="collapse" id="card-panel-combo" data-guide-panel="combo" aria-hidden="true" inert>
+            <div class="collapse-inner">
+              <div class="guide-body">
+                <ul class="bullet-list">
+                  <li><strong>uBlock Origin + List-KR (Firefox)</strong> — 광고 차단이 아주 강해요. 크롬·엣지에서는 uBlock Origin Lite나 AdGuard 확장을 같이 쓰세요.</li>
+                  <li><strong>AdGuard DNS</strong> — 위 4번 카드에서 주소를 복사해 기기 DNS로 넣으면 앱과 브라우저 전체 광고를 먼저 걸러요.</li>
+                  <li><strong>CleanWeb Shield</strong> — 다른 차단기가 놓치기 쉬운 투명 덮개, 강제 팝업, 직접 숨기기를 맡아요.</li>
+                </ul>
+                <p class="callout">일반 광고는 uBlock Origin과 AdGuard DNS가, 투명 덮개와 팝업은 CleanWeb Shield가 맡는 식으로 같이 써도 돼요.</p>
+              </div>
+            </div>
+          </div>
         </article>
 
-        <article class="card" id="license" aria-labelledby="licenseTitle">
-          <div class="card-head-row">
-            <h3 class="card-title" id="licenseTitle"><span aria-hidden="true">📄</span> 오픈소스 · 라이선스</h3>
-            <span class="pill pill-mit">MIT</span>
+        <!-- 11. 꼭 알아두세요 -->
+        <article class="card guide-item">
+          <h3 class="guide-h">
+            <button type="button" class="guide-trigger" id="card-trigger-limits" data-guide-trigger="limits" aria-expanded="false" aria-controls="card-panel-limits">
+              <span class="guide-icon" aria-hidden="true">⚠️</span>
+              <span class="guide-titles">
+                <span class="guide-title">꼭 알아두세요</span>
+                <span class="guide-sub">되는 것과 안 되는 것</span>
+              </span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </button>
+          </h3>
+          <div class="collapse" id="card-panel-limits" data-guide-panel="limits" aria-hidden="true" inert>
+            <div class="collapse-inner">
+              <div class="guide-body">
+                <ul class="bullet-list">
+                  <li>멀쩡한 부분이 숨겨지면 팝업에서 <strong>이 사이트 보호 OFF</strong>를 누르거나 <strong>초기화</strong>한 뒤 새로고침하세요.</li>
+                  <li>아주 큰 광고 목록(EasyList 전체)을 대신하지는 못해요. 그래서 uBlock Origin이나 AdGuard DNS와 같이 쓰는 걸 추천해요.</li>
+                  <li>설치하거나 업데이트하기 전에 열려 있던 페이지는 새로고침(F5)을 해야 적용돼요.</li>
+                  <li>브라우저 설정 화면(<span class="mono">chrome://</span>), 확장 스토어, PDF 화면에서는 동작하지 않아요.</li>
+                  <li>일반 Android 크롬에서는 확장 프로그램을 설치할 수 없어요. 휴대폰에서는 Firefox 계열이나 AdGuard DNS를 써 주세요.</li>
+                  <li>실제 브라우저와 실제 사이트에서의 동작은 쓰는 환경에서 확인이 필요해요. (제작 환경에서는 Node 모의 테스트까지 마쳤어요)</li>
+                </ul>
+              </div>
+            </div>
           </div>
-          <p class="card-desc">자체 코드(manifest, JS, 팝업, AI 판별기, 규칙 JSON)는 MIT License로 배포됩니다. 참고한 오픈소스·필터 프로젝트(EasyList, AdGuard Filters, uBlock Origin, List-KR)의 코드나 필터 전체를 복제하지 않았습니다.</p>
-          <ul class="link-list">
-            <li><a class="link-row" href="https://github.com/khk229241-art/clean-web-shield/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE (MIT) <span aria-hidden="true">↗</span></a></li>
-            <li><a class="link-row" href="https://github.com/khk229241-art/clean-web-shield/blob/main/THIRD_PARTY_LICENSES.txt" target="_blank" rel="noopener noreferrer">THIRD_PARTY_LICENSES.txt <span aria-hidden="true">↗</span></a></li>
-            <li><a class="link-row" href="https://github.com/khk229241-art/clean-web-shield/blob/main/README_KO.txt" target="_blank" rel="noopener noreferrer">README_KO.txt (상세 한국어 설명서) <span aria-hidden="true">↗</span></a></li>
-            <li><a class="link-row" id="repoLink" href="https://github.com/khk229241-art/clean-web-shield" target="_blank" rel="noopener noreferrer">GitHub 저장소 <span aria-hidden="true">↗</span></a></li>
-            <li><a class="link-row" href="https://github.com/khk229241-art/clean-web-shield/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release v2.0.0 <span aria-hidden="true">↗</span></a></li>
-          </ul>
-          <p class="hint">이 페이지는 정적 HTML·CSS·JS만으로 동작해요. 외부 CDN·폰트·추적 스크립트 0개.</p>
+        </article>
+
+        <!-- 12. 라이선스와 저장소 -->
+        <article class="card guide-item">
+          <h3 class="guide-h">
+            <button type="button" class="guide-trigger" id="card-trigger-license" data-guide-trigger="license" aria-expanded="false" aria-controls="card-panel-license">
+              <span class="guide-icon" aria-hidden="true">📄</span>
+              <span class="guide-titles">
+                <span class="guide-title">라이선스와 저장소</span>
+                <span class="guide-sub">무료 MIT · 소스 공개 · 참고한 프로젝트</span>
+              </span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </button>
+          </h3>
+          <div class="collapse" id="card-panel-license" data-guide-panel="license" aria-hidden="true" inert>
+            <div class="collapse-inner">
+              <div class="guide-body">
+                <div class="card-head-row">
+                  <p class="body-line">이 확장의 코드는 <strong>MIT License</strong>로 누구나 무료로 쓸 수 있어요.</p>
+                  <span class="pill pill-mit">MIT</span>
+                </div>
+                <p class="body-line">참고한 오픈소스·필터 프로젝트(EasyList, AdGuard Filters, uBlock Origin, List-KR)의 코드나 필터 전체를 그대로 가져오지는 않았어요.</p>
+                <ul class="link-list">
+                  <li><a class="link-row" href="https://github.com/khk229241-art/clean-web-shield/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE (MIT) <span aria-hidden="true">↗</span></a></li>
+                  <li><a class="link-row" href="https://github.com/khk229241-art/clean-web-shield/blob/main/THIRD_PARTY_LICENSES.txt" target="_blank" rel="noopener noreferrer">THIRD_PARTY_LICENSES.txt <span aria-hidden="true">↗</span></a></li>
+                  <li><a class="link-row" href="https://github.com/khk229241-art/clean-web-shield/blob/main/README_KO.txt" target="_blank" rel="noopener noreferrer">README_KO.txt (자세한 한국어 설명서) <span aria-hidden="true">↗</span></a></li>
+                  <li><a class="link-row" id="repoLink" href="https://github.com/khk229241-art/clean-web-shield" target="_blank" rel="noopener noreferrer">GitHub 저장소 <span aria-hidden="true">↗</span></a></li>
+                  <li><a class="link-row" href="https://github.com/khk229241-art/clean-web-shield/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release v2.0.0 <span aria-hidden="true">↗</span></a></li>
+                </ul>
+                <p class="hint">이 페이지는 정적 HTML·CSS·JS만으로 동작해요. 외부 CDN·폰트·추적 스크립트 0개.</p>
+              </div>
+            </div>
+          </div>
         </article>
       </div>
     </section>
