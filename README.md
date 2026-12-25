@@ -5,6 +5,8 @@
 특정 사이트 전용이 아니며, 불법/특정 사이트 도메인을 하드코딩하지 않습니다. 외부 서버로 데이터를 몰래 보내지 않습니다.
 
 > **⬇️ 다운로드: [CleanWeb Shield v2.0.0 (clean-web-shield.zip)](https://github.com/khk229241-art/clean-web-shield/releases/download/v2.0.0/clean-web-shield.zip)**
+>
+> **🌐 소개·설치 가이드·점수제 체험 웹앱: [khk229241-art.github.io/clean-web-shield](https://khk229241-art.github.io/clean-web-shield/)**
 
 ---
 
